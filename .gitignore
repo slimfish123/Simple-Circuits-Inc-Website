@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Dev artifacts
+temporary screenshots/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Local Claude state
+.claude/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
